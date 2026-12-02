@@ -20,8 +20,8 @@ filters:
 
 In [Lesson 2](lesson2a.qmd), we read in and manipulated our data set, and merged in NDVI
 (greenness) data by census tract. Last week (Week 3) you worked through hypothesis components
-(exposure, outcome, population, expected relationship), conceptual frameworks, and the
-mediator-vs-modifier distinction. This week's module is about **exploratory data analysis and
+(exposure, outcome, population, expected relationship) and used a conceptual framework to turn a
+research question into a study plan. This week's module is about **exploratory data analysis and
 data cleaning**. This tutorial is the **Practice** half: hands-on
 descriptive statistics, data cleaning, and visualization in R.
 

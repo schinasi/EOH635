@@ -1,5 +1,5 @@
 ---
-title: "Lesson 3: Reading a Published Conceptual Framework"
+title: "Lesson 3: Using a Conceptual Framework to Plan a Study"
 subtitle: "EOH 635 — Managing and Analyzing Environmental Epidemiology Data"
 author: "Leah Schinasi"
 date: today
@@ -12,11 +12,29 @@ format:
 
 # Introduction
 
-This week's Practice activity is a little different from a typical R tutorial. Instead of working through new code, you will work through a published paper — applying the vocabulary you just learned in the lectures (exposure, outcome, mediator, confounder, effect modifier) to decode a real framework from the environmental epidemiology literature.
+This week's Practice activity is a little different from a typical R tutorial. Instead of writing code, you will work through a published framework from the environmental epidemiology literature and use it to plan a study.
 
-The paper is:
+A **conceptual framework** is a picture of what you think is going on, drawn *before* you collect or analyze any data. Boxes are the things you think matter; arrows are the relationships you think exist between them. A good framework does three jobs:
+
+1. **It focuses your question.** The main arrow, from your exposure to your outcome, *is* your research question.
+2. **It makes your assumptions visible.** Every box and every arrow is a claim. Writing them down means you, your reviewers, and your readers can defend or challenge each one.
+3. **It tells you what data you need.** Every box is something you will have to measure, or a limitation you will have to admit.
+
+That is why the framework comes *first*: it shapes the hypothesis, the variables you collect, and, later, the analysis.
+
+The paper for this week is:
 
 > Lachowycz K, Jones AP. (2013). Towards a better understanding of the relationship between greenspace and health: Development of a theoretical framework. *Landscape and Urban Planning*, 118, 62–69.
+
+::: {.callout-tip}
+## Optional background reading
+
+If you want a short, plain-language introduction to building conceptual models, see:
+
+> Earp JA, Ennett ST. (1991). Conceptual models for health education research and practice. *Health Education Research*, 6(2), 163–171.
+
+It is written for students and walks through how to build a model from a research question, step by step.
+:::
 
 ::: {.callout-important}
 ## How to use this tutorial
@@ -29,117 +47,132 @@ Work through the four parts in order — each builds on the one before it. Each 
 ::: {.callout-note}
 ## Before you begin
 
-Open the Lachowycz & Jones (2013) paper and find **Figure 1** (the framework diagram on page 64 of the PDF). Keep it in front of you throughout Parts 1–4. Most of what you need is in that figure — the text provides context, but the diagram is the primary object you are working with.
+Open the Lachowycz & Jones (2013) paper and find **Figure 1** (the framework diagram on page 64 of the PDF). Keep it in front of you throughout Parts 1–3. Most of what you need is in that figure — the text provides context, but the diagram is the primary object you are working with.
 
-**One note on terminology:** Lachowycz and Jones use the word *moderator* where this course uses *effect modifier*. These terms mean the same thing. A moderator changes the strength or direction of the main association across subgroups.
+Don't worry about the technical labels on the figure's columns yet. For now we will read it with plain-language questions. Later in the course we will come back to this same figure and give its parts their formal epidemiologic names.
 :::
 
 ---
 
-# Part 1: Orient Yourself — Find the Core Hypothesis
+# Part 1: Find the Main Relationship
 
-Every framework, no matter how complex, starts with a simple two-box hypothesis: **exposure → outcome**. Before you try to read all the complexity in Figure 1, find that core.
+Every framework, no matter how complex, is built around one main relationship: **exposure → outcome**. Before you try to read everything in Figure 1, find that core.
 
-**1a.** Looking at Figure 1, identify the core exposure and the core outcomes. Write them down in your own words.
+**1a.** Looking at Figure 1, what is the main relationship the authors care about?
 
-- What is the exposure? How is it measured?
+- What is the exposure? How might it be measured?
 - What are the outcomes? How does the framework organize them?
-- Is the exposure measured at the individual level or the neighborhood/area level?
+- Is the exposure measured for individual people, or for neighborhoods/areas?
 
-**1b.** In one sentence, state the hypothesis that Figure 1 is built around. Write it the way you would write a hypothesis for Milestone 1 — specific, directional, using "associated with."
+**1b.** In one sentence, state the hypothesis that Figure 1 is built around. Write it the way you would write a hypothesis for Milestone 1 — specific, directional, and naming the population.
 
 ::: {.callout-note collapse="true" title="💡 Answer guide — click to reveal after attempting"}
 
 **1a.**
 
 - **Exposure:** Access to greenspace — measured at the neighborhood or area level as distance to greenspace, amount of greenspace in the area, or similar spatial measures.
-- **Outcomes:** The framework distinguishes two broad categories: **physical health** (e.g., weight management, blood pressure, reduced risk of chronic disease) and **psychological health** (e.g., improved mental wellbeing, stress recovery, reduced aggression). These are shown as interacting rather than completely separate.
-- The exposure is **area-level**; outcomes are typically measured at the **individual level**.
+- **Outcomes:** The framework distinguishes two broad categories: **physical health** (e.g., weight management, blood pressure, reduced risk of chronic disease) and **psychological health** (e.g., improved mental wellbeing, stress recovery). These are shown as interacting rather than completely separate.
+- The exposure is **area-level**; outcomes are typically measured for **individuals**. That mismatch is worth noticing — it will matter when you think about what your data can and cannot tell you.
 
-**1b.** A reasonable hypothesis: *Among urban residents, those living in neighborhoods with greater access to greenspace will have better physical and mental health outcomes, compared to those with lower greenspace access.* Notice the need for "associated with" even here — Lachowycz and Jones are careful to describe their causal pathways as *hypothetical*.
+**1b.** A reasonable hypothesis: *Among urban adults, living in a neighborhood with more greenspace will be associated with better physical and mental health, compared with living in a neighborhood with less greenspace.* Notice the phrase "associated with." Lachowycz and Jones are careful to describe their pathways as *hypothetical* — the framework is a set of ideas to be tested, not a set of findings.
 
 :::
 
 ---
 
-# Part 2: Identify the Mediators
+# Part 2: Read the Rest of the Framework with Plain Questions
 
-The middle column of Figure 1 is labeled "Potential mediators." These are variables on the causal pathway between the exposure and the outcomes — they explain *how* access to greenspace could improve health.
+Now look at everything *else* in Figure 1. You don't need technical vocabulary to read it — just ask these questions.
 
-**2a.** The authors group the mediators into three broad categories. Identify and name those three categories from the figure.
+**2a. How do the authors think it works?** The middle of the figure shows the routes by which greenspace might lead to better health. The authors group these routes into three broad categories. Name them.
 
-**2b.** Pick *one specific mediator* from any of the three categories that makes intuitive sense to you. In 2–3 sentences, explain:
+**2b.** Pick **one** route that makes intuitive sense to you. In one or two sentences, tell the story: *greenspace → [your route] → health*. Why would more greenspace lead to more of this thing, and why would more of this thing lead to better health?
 
-- Where it sits in the causal story (exposure → mediator → outcome)
-- Why it belongs on the *pathway* rather than being a confounder
-
-**2c.** The authors note in Section 2.2 that evidence for mediators "operating in practice remains elusive." In your own words, why would that be the case? What would you need in order to actually test whether a mediator is operating?
-
-*(Hint: think about what a cross-sectional study can and cannot tell you about timing and sequence.)*
+**2c. Would it look different for some people or places?** The left side of the figure lists factors that the authors think could make the greenspace–health relationship stronger or weaker. They organize these into groups. Name the groups, and pick one factor that you think would matter a lot. Explain in a sentence why the relationship might be stronger (or weaker) in that group.
 
 ::: {.callout-note collapse="true" title="💡 Answer guide — click to reveal after attempting"}
 
-**2a.** The three mediator categories are:
+**2a.** The three categories of routes are:
 
-1. **Improved perceptions of the living environment** (aesthetic satisfaction, sense of having the park there)
+1. **Improved perceptions of the living environment** (e.g., satisfaction with the neighborhood)
 2. **Aesthetic pleasure and relaxation from viewing greenspace**
-3. **Use of greenspace** — which includes relaxation activities, physical activities (jogging, football, playing), active travel (walking and cycling), interaction with wildlife, social interactions, and participation in group activities
+3. **Use of greenspace** — including relaxation, physical activity (jogging, playing sports), active travel (walking and cycling), contact with nature, social interaction, and group activities
 
-**2b.** Any well-reasoned answer works. Example: *Physical activity (a form of greenspace use) sits between greenspace access and physical health outcomes.* It belongs on the pathway — not as a confounder — because it is caused *by* greenspace access and then causes improved health. A confounder would independently cause both greenspace access and health through a separate mechanism; a mediator is activated by the exposure itself.
+**2b.** Any well-reasoned story works. Example: *People who live near more greenspace have more places to walk, jog, and play, so they are more physically active; regular physical activity lowers blood pressure and helps with weight management.* Notice that your story makes two claims — greenspace → activity, and activity → health. Each one could be true or false on its own.
 
-**2c.** Cross-sectional studies measure the exposure, mediator, and outcome all at the same time. That means you cannot establish what came first — did living near greenspace lead to more physical activity, which then improved health? Or did healthier people choose to live near greenspace? To actually test mediation, you would ideally need longitudinal data where you measure changes in the mediator (e.g., physical activity levels) and the outcome over time in response to changes in the exposure — or a natural experiment where greenspace is introduced in an area and you can observe what happens next.
+**2c.** The groups are:
 
-:::
+1. **Demographic factors** (age, gender, ethnicity, socioeconomic status, occupation and lifestyle, household characteristics, dog and car ownership)
+2. **Living context** (cultural factors, community activity, safety and infrastructure, government policy, rural–urban setting)
+3. **Characteristics of the greenspace itself** (features, quality, maintenance, type of use, safety)
 
----
-
-# Part 3: Identify the Moderators (Effect Modifiers)
-
-The left column of Figure 1 is labeled "Potential moderating factors." These are variables that change the *strength or direction* of the greenspace–health association across different groups or contexts — what this course calls **effect modifiers**.
-
-**3a.** The authors organize the moderating factors into three groups. Name the three groups as they appear in the figure.
-
-**3b.** The authors argue that socioeconomic status (SES) can act as a **moderator**, not just a confounder. In plain language, what is the difference between those two claims? What would it mean for SES to *modify* the greenspace–health association, as opposed to *confound* it?
-
-*(Hint: think about what "adjusting for" a variable does in a regression model, versus what "stratifying by" a variable does.)*
-
-**3c.** Identify **one moderating factor** that you could examine using variables available in the class dataset. Name the variable you would use and describe what group comparison you would make.
-
-::: {.callout-note collapse="true" title="💡 Answer guide — click to reveal after attempting"}
-
-**3a.** The three groups of moderating factors are:
-
-1. **Demographic factors** (age, gender, ethnicity, SES, occupation and lifestyle, household characteristics, dog ownership, car ownership)
-2. **Living context** (cultural factors, community activity, safety and infrastructure, government policy, rural–urban setting, surface/greenery on routes)
-3. **Characteristics of green space** (features, quality, maintenance/attractiveness, level and type of use, safety and privacy)
-
-Climate is shown separately as a fourth column in the figure.
-
-**3b.** Calling SES a *confounder* means: wealthier neighborhoods tend to have more greenspace AND lower disease rates through entirely separate mechanisms, so SES creates a spurious association that must be removed by adjusting for it in a model. Calling SES a *moderator (effect modifier)* means something different: the *size* of the greenspace–health benefit differs by SES level — for example, lower-SES residents may benefit more from greenspace access because they have fewer alternative health-promoting resources. The authors suggest both may be true simultaneously. Adjusting for SES (as a confounder) removes its confounding influence on the overall estimate; stratifying by SES (as a modifier) reveals whether the greenspace benefit is bigger or smaller in different groups.
-
-**3c.** Several variables work. For example:
-
-- `pov_allage` (tract-level poverty proportion): you could compare the greenspace–health association in high-poverty versus low-poverty tracts
-- `age`: compare the association in younger versus older participants
-- `female` (0/1): compare the association by sex, as the paper discusses gender differences in greenspace use
+Climate appears separately. Example of a good answer: *Safety — if a park is nearby but people feel unsafe there, they may not use it, so greenspace would matter less for health in neighborhoods where people feel unsafe.*
 
 :::
 
 ---
 
-# Part 4: Read Critically — What Is Missing?
+# Part 3: Read Critically — What Is Missing?
 
-A conceptual framework is a theory about what matters. Part of reading a framework critically is noticing what it *doesn't* include, and asking whether that matters.
+A conceptual framework is a theory about what matters. Part of reading a framework is noticing what it *doesn't* include, and asking whether that matters.
 
-**4a.** The authors acknowledge in their Discussion that the framework was built primarily from cross-sectional studies. Why does that matter? What types of causal claims does Figure 1 make that cross-sectional evidence cannot actually establish?
+**3a.** The authors note one route that they *deliberately left out* of the framework — greenspace protecting people from environmental stressors such as air pollution and heat (see the end of page 67 in the paper). Why did they leave it out? Given what you know about trees, air quality, and urban heat, do you agree?
 
-**4b.** The authors note one route of mediation that was *deliberately excluded* from the framework — the role of greenspace as a protector from environmental stressors such as pollution and heat (see the end of page 67 in the paper). Why did they exclude it? Do you agree with that decision, given what we now know about greenspace and air quality?
+**3b.** The framework was built mostly from studies that measured greenspace and health at the same point in time. The arrows in Figure 1 all point from greenspace toward health. Can you think of a reason the arrow might sometimes run the *other* way — or a reason that people in green neighborhoods might be healthier that has nothing to do with the greenspace itself?
 
 ::: {.callout-note collapse="true" title="💡 Answer guide — click to reveal after attempting"}
 
-**4a.** Cross-sectional studies measure everything at one point in time, making it impossible to establish what came first. Figure 1 uses arrows to imply temporal sequence and causal direction — but those arrows are theoretical claims, not conclusions from cross-sectional data. In particular, you cannot rule out reverse causation (healthier people choosing to live near greenspace) or confirm that the mediating variables operate in the sequence the diagram shows.
+**3a.** The authors excluded it mainly because, at the time, there was not enough epidemiological evidence that it operated as a pathway in real populations. Whether that was the right call is worth debating: the mechanism is plausible (trees can remove some air pollutants and reduce the urban heat island effect), and much more research has been done since 2013. Many researchers would include it in an updated version — and the authors themselves say it "could potentially be incorporated" as evidence emerges. For an environmental health study, this is exactly the kind of decision you should make on purpose and explain.
 
-**4b.** The authors excluded it primarily because of insufficient epidemiological evidence at the time — not enough studies had directly tested it as a mechanism linking greenspace access to health outcomes in free-living populations. Whether that was the right call is worth debating: there is a plausible biological mechanism (trees absorb particulate matter, greenspace reduces urban heat island effects), and we now know considerably more about greenspace and air quality. Many researchers would argue this pathway deserves inclusion in updated versions of the framework — and indeed, the authors themselves suggest it "could potentially be incorporated" as evidence emerges.
+**3b.** Some possibilities:
+
+- **The arrow runs the other way:** healthier, more active people may *choose* to live near parks.
+- **Something else explains both:** wealthier neighborhoods often have more and better-maintained greenspace, *and* residents with more money tend to have better health for many other reasons (healthcare access, healthier housing, less financial stress).
+
+You don't need names for these problems yet — but notice that you thought of them *by looking at the framework*. That is one of the main reasons to draw one. We will come back to these ideas, with formal names and methods for dealing with them, in later lessons.
+
+:::
+
+---
+
+# Part 4: From Framework to Study Plan
+
+This is where the framework starts doing work for *your* project. You'll practice the steps you will follow for Milestone 1, using the greenspace framework and our class dataset (see the [Data Codebook](codebook.qmd)).
+
+**4a. Pick one arrow.** Choose one exposure → outcome relationship from Figure 1 that you could study in Philadelphia.
+
+**4b. Write a research question.** One sentence, ending in a question mark. Name the population, the exposure, and the outcome.
+
+**4c. Turn it into a hypothesis.** Rewrite the question as a directional statement — what do you *expect* to find?
+
+**4d. List the boxes you need.** Using Figure 1, list the variables you would need to study your relationship well: the exposure, the outcome, at least one route from Part 2, at least one factor that might change the relationship, and at least one "other explanation" from Part 3b.
+
+**4e. Check the data.** For each variable on your list, look in the Data Codebook. Is it there? What is it called? If it is *not* there, write one sentence about what that means for your study.
+
+::: {.callout-note collapse="true" title="💡 Answer guide — click to reveal after attempting"}
+
+One worked example (many others are possible):
+
+**4a.** Neighborhood greenspace → mental health.
+
+**4b.** *Among adults living in Philadelphia, is living in a census tract with more greenness associated with reporting good mental health?*
+
+**4c.** *Among adults living in Philadelphia, those living in census tracts with higher greenness will be more likely to report good mental health than those living in tracts with lower greenness.*
+
+**4d and 4e.**
+
+| What it is in the framework | Variable I'd want | In the class data? |
+|---|---|---|
+| Exposure | Neighborhood greenness | ✅ `X2015_NDVI` (tract NDVI) or `hrlctree` (tract tree canopy) |
+| Outcome | Mental health | ✅ `mental_health` (also `stress`, `extreme_stress`) |
+| A route (Part 2) | Uses greenspace / is physically active | ⚠️ Partly — `physical_activity` exists, but it doesn't tell us whether the activity happened in greenspace |
+| A route (Part 2) | Social interaction | ✅ `social_capital` |
+| Might change the relationship (Part 2c) | Age, gender | ✅ `age`, `gender` |
+| Might change the relationship (Part 2c) | Feeling safe in the neighborhood | ✅ `daytime_safe` |
+| Other explanation (Part 3b) | Neighborhood poverty | ✅ `pov_allage` |
+| Not in the data | Quality or maintenance of the greenspace | ❌ Not available — a limitation to name in the write-up |
+
+Notice that the last row is just as useful as the others. A framework tells you what you *can't* measure, so you can say so honestly before anyone asks.
 
 :::
 
@@ -147,6 +180,12 @@ A conceptual framework is a theory about what matters. Part of reading a framewo
 
 # Wrapping Up
 
-The framework-reading skills you just applied — finding the exposure, outcome, mediators, and moderators in someone else's published diagram — are exactly the skills you need to build your own framework for Milestone 1.
+You just used someone else's framework to do the three things a framework is for: focus a question, make assumptions visible, and figure out what data you need. Milestone 1 asks you to do the same thing for your own exposure and outcome.
 
-As you move into the Apply work, keep this in mind: **every box in your framework needs a sentence of justification.** Lachowycz and Jones wrote paragraphs for each element. Your Milestone 1 written explanation asks for one sentence per variable explaining why it is there and what role it plays — the same kind of reasoning, at a smaller scale.
+As you move into the Apply work, keep this in mind: **every box in your framework needs a sentence of justification.** Lachowycz and Jones wrote paragraphs for each element. Your Milestone 1 written explanation asks for one sentence per variable explaining why it is there — the same kind of reasoning, at a smaller scale.
+
+::: {.callout-note}
+## Coming later in the course
+
+The boxes you sorted with plain questions today have formal names. The "routes" in Part 2 are called **mediators**. The factors that could make the relationship stronger or weaker are **effect modifiers** (Lachowycz and Jones call them *moderators*). The "other explanations" in Part 3b include **confounders**. In [Lesson 7](lesson7.qmd) and [Lesson 8](lesson8.qmd) you will learn what each one means for your analysis — and you will revisit Figure 1 to relabel it.
+:::
