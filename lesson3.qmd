@@ -18,7 +18,7 @@ A **conceptual framework** is a picture of what you think is going on, drawn *be
 
 1. **It focuses your question.** The main arrow, from your exposure to your outcome, *is* your research question.
 2. **It makes your assumptions visible.** Every box and every arrow is a claim. Writing them down means you, your reviewers, and your readers can defend or challenge each one.
-3. **It tells you what data you need.** Every box is something you will have to measure, or a limitation you will have to admit.
+3. **It tells you what data you need.** Every box in the framework you analyze is something you will have to measure. Anything you think matters but can't measure stays out of that diagram, and you name it in your write-up as a limitation.
 
 That is why the framework comes *first*: it shapes the hypothesis, the variables you collect, and, later, the analysis.
 
@@ -34,6 +34,8 @@ If you want a short, plain-language introduction to building conceptual models, 
 > Earp JA, Ennett ST. (1991). Conceptual models for health education research and practice. *Health Education Research*, 6(2), 163–171.
 
 It is written for students and walks through how to build a model from a research question, step by step.
+
+**Heads-up on vocabulary:** Earp and Ennett label some variables in their figures as *mediating*, *confounding*, and *modifying*. You don't need those terms for this lesson. We will define each one properly in [Lesson 7](lesson7.qmd) and [Lesson 8](lesson8.qmd).
 :::
 
 ::: {.callout-important}
