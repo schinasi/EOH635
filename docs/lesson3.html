@@ -2,14 +2,14 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Leah Schinasi">
-<meta name="dcterms.date" content="2026-11-17">
+<meta name="dcterms.date" content="2026-12-02">
 
-<title>Lesson 3: Reading a Published Conceptual Framework – EOH 635: Managing and Analyzing Environmental Epidemiology Data</title>
+<title>Lesson 3: Using a Conceptual Framework to Plan a Study – EOH 635: Managing and Analyzing Environmental Epidemiology Data</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -164,10 +164,10 @@ ul.task-list li input[type="checkbox"] {
    
   <ul class="collapse">
   <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
-  <li><a href="#part-1-orient-yourself-find-the-core-hypothesis" id="toc-part-1-orient-yourself-find-the-core-hypothesis" class="nav-link" data-scroll-target="#part-1-orient-yourself-find-the-core-hypothesis">Part 1: Orient Yourself — Find the Core Hypothesis</a></li>
-  <li><a href="#part-2-identify-the-mediators" id="toc-part-2-identify-the-mediators" class="nav-link" data-scroll-target="#part-2-identify-the-mediators">Part 2: Identify the Mediators</a></li>
-  <li><a href="#part-3-identify-the-moderators-effect-modifiers" id="toc-part-3-identify-the-moderators-effect-modifiers" class="nav-link" data-scroll-target="#part-3-identify-the-moderators-effect-modifiers">Part 3: Identify the Moderators (Effect Modifiers)</a></li>
-  <li><a href="#part-4-read-critically-what-is-missing" id="toc-part-4-read-critically-what-is-missing" class="nav-link" data-scroll-target="#part-4-read-critically-what-is-missing">Part 4: Read Critically — What Is Missing?</a></li>
+  <li><a href="#part-1-find-the-main-relationship" id="toc-part-1-find-the-main-relationship" class="nav-link" data-scroll-target="#part-1-find-the-main-relationship">Part 1: Find the Main Relationship</a></li>
+  <li><a href="#part-2-read-the-rest-of-the-framework-with-plain-questions" id="toc-part-2-read-the-rest-of-the-framework-with-plain-questions" class="nav-link" data-scroll-target="#part-2-read-the-rest-of-the-framework-with-plain-questions">Part 2: Read the Rest of the Framework with Plain Questions</a></li>
+  <li><a href="#part-3-read-critically-what-is-missing" id="toc-part-3-read-critically-what-is-missing" class="nav-link" data-scroll-target="#part-3-read-critically-what-is-missing">Part 3: Read Critically — What Is Missing?</a></li>
+  <li><a href="#part-4-from-framework-to-study-plan" id="toc-part-4-from-framework-to-study-plan" class="nav-link" data-scroll-target="#part-4-from-framework-to-study-plan">Part 4: From Framework to Study Plan</a></li>
   <li><a href="#wrapping-up" id="toc-wrapping-up" class="nav-link" data-scroll-target="#wrapping-up">Wrapping Up</a></li>
   </ul>
 </nav>
@@ -177,7 +177,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Lesson 3: Reading a Published Conceptual Framework</h1>
+<h1 class="title">Lesson 3: Using a Conceptual Framework to Plan a Study</h1>
 <p class="subtitle lead">EOH 635 — Managing and Analyzing Environmental Epidemiology Data</p>
 </div>
 
@@ -195,7 +195,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 17, 2026</p>
+      <p class="date">December 2, 2026</p>
     </div>
   </div>
   
@@ -209,11 +209,35 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="introduction" class="level1">
 <h1>Introduction</h1>
-<p>This week’s Practice activity is a little different from a typical R tutorial. Instead of working through new code, you will work through a published paper — applying the vocabulary you just learned in the lectures (exposure, outcome, mediator, confounder, effect modifier) to decode a real framework from the environmental epidemiology literature.</p>
-<p>The paper is:</p>
+<p>This week’s Practice activity is a little different from a typical R tutorial. Instead of writing code, you will work through a published framework from the environmental epidemiology literature and use it to plan a study.</p>
+<p>A <strong>conceptual framework</strong> is a picture of what you think is going on, drawn <em>before</em> you collect or analyze any data. Boxes are the things you think matter; arrows are the relationships you think exist between them. A good framework does three jobs:</p>
+<ol type="1">
+<li><strong>It focuses your question.</strong> The main arrow, from your exposure to your outcome, <em>is</em> your research question.</li>
+<li><strong>It makes your assumptions visible.</strong> Every box and every arrow is a claim. Writing them down means you, your reviewers, and your readers can defend or challenge each one.</li>
+<li><strong>It tells you what data you need.</strong> Every box is something you will have to measure, or a limitation you will have to admit.</li>
+</ol>
+<p>That is why the framework comes <em>first</em>: it shapes the hypothesis, the variables you collect, and, later, the analysis.</p>
+<p>The paper for this week is:</p>
 <blockquote class="blockquote">
 <p>Lachowycz K, Jones AP. (2013). Towards a better understanding of the relationship between greenspace and health: Development of a theoretical framework. <em>Landscape and Urban Planning</em>, 118, 62–69.</p>
 </blockquote>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Optional background reading
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>If you want a short, plain-language introduction to building conceptual models, see:</p>
+<blockquote class="blockquote">
+<p>Earp JA, Ennett ST. (1991). Conceptual models for health education research and practice. <em>Health Education Research</em>, 6(2), 163–171.</p>
+</blockquote>
+<p>It is written for students and walks through how to build a model from a research question, step by step.</p>
+</div>
+</div>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -238,57 +262,22 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Open the Lachowycz &amp; Jones (2013) paper and find <strong>Figure 1</strong> (the framework diagram on page 64 of the PDF). Keep it in front of you throughout Parts 1–4. Most of what you need is in that figure — the text provides context, but the diagram is the primary object you are working with.</p>
-<p><strong>One note on terminology:</strong> Lachowycz and Jones use the word <em>moderator</em> where this course uses <em>effect modifier</em>. These terms mean the same thing. A moderator changes the strength or direction of the main association across subgroups.</p>
+<p>Open the Lachowycz &amp; Jones (2013) paper and find <strong>Figure 1</strong> (the framework diagram on page 64 of the PDF). Keep it in front of you throughout Parts 1–3. Most of what you need is in that figure — the text provides context, but the diagram is the primary object you are working with.</p>
+<p>Don’t worry about the technical labels on the figure’s columns yet. For now we will read it with plain-language questions. Later in the course we will come back to this same figure and give its parts their formal epidemiologic names.</p>
 </div>
 </div>
 <hr>
 </section>
-<section id="part-1-orient-yourself-find-the-core-hypothesis" class="level1">
-<h1>Part 1: Orient Yourself — Find the Core Hypothesis</h1>
-<p>Every framework, no matter how complex, starts with a simple two-box hypothesis: <strong>exposure → outcome</strong>. Before you try to read all the complexity in Figure 1, find that core.</p>
-<p><strong>1a.</strong> Looking at Figure 1, identify the core exposure and the core outcomes. Write them down in your own words.</p>
+<section id="part-1-find-the-main-relationship" class="level1">
+<h1>Part 1: Find the Main Relationship</h1>
+<p>Every framework, no matter how complex, is built around one main relationship: <strong>exposure → outcome</strong>. Before you try to read everything in Figure 1, find that core.</p>
+<p><strong>1a.</strong> Looking at Figure 1, what is the main relationship the authors care about?</p>
 <ul>
-<li>What is the exposure? How is it measured?</li>
+<li>What is the exposure? How might it be measured?</li>
 <li>What are the outcomes? How does the framework organize them?</li>
-<li>Is the exposure measured at the individual level or the neighborhood/area level?</li>
+<li>Is the exposure measured for individual people, or for neighborhoods/areas?</li>
 </ul>
-<p><strong>1b.</strong> In one sentence, state the hypothesis that Figure 1 is built around. Write it the way you would write a hypothesis for Milestone 1 — specific, directional, using “associated with.”</p>
-<div class="callout callout-style-default callout-note callout-titled" title="💡 Answer guide — click to reveal after attempting">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>💡 Answer guide — click to reveal after attempting
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><strong>1a.</strong></p>
-<ul>
-<li><strong>Exposure:</strong> Access to greenspace — measured at the neighborhood or area level as distance to greenspace, amount of greenspace in the area, or similar spatial measures.</li>
-<li><strong>Outcomes:</strong> The framework distinguishes two broad categories: <strong>physical health</strong> (e.g., weight management, blood pressure, reduced risk of chronic disease) and <strong>psychological health</strong> (e.g., improved mental wellbeing, stress recovery, reduced aggression). These are shown as interacting rather than completely separate.</li>
-<li>The exposure is <strong>area-level</strong>; outcomes are typically measured at the <strong>individual level</strong>.</li>
-</ul>
-<p><strong>1b.</strong> A reasonable hypothesis: <em>Among urban residents, those living in neighborhoods with greater access to greenspace will have better physical and mental health outcomes, compared to those with lower greenspace access.</em> Notice the need for “associated with” even here — Lachowycz and Jones are careful to describe their causal pathways as <em>hypothetical</em>.</p>
-</div>
-</div>
-</div>
-<hr>
-</section>
-<section id="part-2-identify-the-mediators" class="level1">
-<h1>Part 2: Identify the Mediators</h1>
-<p>The middle column of Figure 1 is labeled “Potential mediators.” These are variables on the causal pathway between the exposure and the outcomes — they explain <em>how</em> access to greenspace could improve health.</p>
-<p><strong>2a.</strong> The authors group the mediators into three broad categories. Identify and name those three categories from the figure.</p>
-<p><strong>2b.</strong> Pick <em>one specific mediator</em> from any of the three categories that makes intuitive sense to you. In 2–3 sentences, explain:</p>
-<ul>
-<li>Where it sits in the causal story (exposure → mediator → outcome)</li>
-<li>Why it belongs on the <em>pathway</em> rather than being a confounder</li>
-</ul>
-<p><strong>2c.</strong> The authors note in Section 2.2 that evidence for mediators “operating in practice remains elusive.” In your own words, why would that be the case? What would you need in order to actually test whether a mediator is operating?</p>
-<p><em>(Hint: think about what a cross-sectional study can and cannot tell you about timing and sequence.)</em></p>
+<p><strong>1b.</strong> In one sentence, state the hypothesis that Figure 1 is built around. Write it the way you would write a hypothesis for Milestone 1 — specific, directional, and naming the population.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="💡 Answer guide — click to reveal after attempting">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -301,26 +290,24 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>2a.</strong> The three mediator categories are:</p>
-<ol type="1">
-<li><strong>Improved perceptions of the living environment</strong> (aesthetic satisfaction, sense of having the park there)</li>
-<li><strong>Aesthetic pleasure and relaxation from viewing greenspace</strong></li>
-<li><strong>Use of greenspace</strong> — which includes relaxation activities, physical activities (jogging, football, playing), active travel (walking and cycling), interaction with wildlife, social interactions, and participation in group activities</li>
-</ol>
-<p><strong>2b.</strong> Any well-reasoned answer works. Example: <em>Physical activity (a form of greenspace use) sits between greenspace access and physical health outcomes.</em> It belongs on the pathway — not as a confounder — because it is caused <em>by</em> greenspace access and then causes improved health. A confounder would independently cause both greenspace access and health through a separate mechanism; a mediator is activated by the exposure itself.</p>
-<p><strong>2c.</strong> Cross-sectional studies measure the exposure, mediator, and outcome all at the same time. That means you cannot establish what came first — did living near greenspace lead to more physical activity, which then improved health? Or did healthier people choose to live near greenspace? To actually test mediation, you would ideally need longitudinal data where you measure changes in the mediator (e.g., physical activity levels) and the outcome over time in response to changes in the exposure — or a natural experiment where greenspace is introduced in an area and you can observe what happens next.</p>
+<p><strong>1a.</strong></p>
+<ul>
+<li><strong>Exposure:</strong> Access to greenspace — measured at the neighborhood or area level as distance to greenspace, amount of greenspace in the area, or similar spatial measures.</li>
+<li><strong>Outcomes:</strong> The framework distinguishes two broad categories: <strong>physical health</strong> (e.g., weight management, blood pressure, reduced risk of chronic disease) and <strong>psychological health</strong> (e.g., improved mental wellbeing, stress recovery). These are shown as interacting rather than completely separate.</li>
+<li>The exposure is <strong>area-level</strong>; outcomes are typically measured for <strong>individuals</strong>. That mismatch is worth noticing — it will matter when you think about what your data can and cannot tell you.</li>
+</ul>
+<p><strong>1b.</strong> A reasonable hypothesis: <em>Among urban adults, living in a neighborhood with more greenspace will be associated with better physical and mental health, compared with living in a neighborhood with less greenspace.</em> Notice the phrase “associated with.” Lachowycz and Jones are careful to describe their pathways as <em>hypothetical</em> — the framework is a set of ideas to be tested, not a set of findings.</p>
 </div>
 </div>
 </div>
 <hr>
 </section>
-<section id="part-3-identify-the-moderators-effect-modifiers" class="level1">
-<h1>Part 3: Identify the Moderators (Effect Modifiers)</h1>
-<p>The left column of Figure 1 is labeled “Potential moderating factors.” These are variables that change the <em>strength or direction</em> of the greenspace–health association across different groups or contexts — what this course calls <strong>effect modifiers</strong>.</p>
-<p><strong>3a.</strong> The authors organize the moderating factors into three groups. Name the three groups as they appear in the figure.</p>
-<p><strong>3b.</strong> The authors argue that socioeconomic status (SES) can act as a <strong>moderator</strong>, not just a confounder. In plain language, what is the difference between those two claims? What would it mean for SES to <em>modify</em> the greenspace–health association, as opposed to <em>confound</em> it?</p>
-<p><em>(Hint: think about what “adjusting for” a variable does in a regression model, versus what “stratifying by” a variable does.)</em></p>
-<p><strong>3c.</strong> Identify <strong>one moderating factor</strong> that you could examine using variables available in the class dataset. Name the variable you would use and describe what group comparison you would make.</p>
+<section id="part-2-read-the-rest-of-the-framework-with-plain-questions" class="level1">
+<h1>Part 2: Read the Rest of the Framework with Plain Questions</h1>
+<p>Now look at everything <em>else</em> in Figure 1. You don’t need technical vocabulary to read it — just ask these questions.</p>
+<p><strong>2a. How do the authors think it works?</strong> The middle of the figure shows the routes by which greenspace might lead to better health. The authors group these routes into three broad categories. Name them.</p>
+<p><strong>2b.</strong> Pick <strong>one</strong> route that makes intuitive sense to you. In one or two sentences, tell the story: <em>greenspace → [your route] → health</em>. Why would more greenspace lead to more of this thing, and why would more of this thing lead to better health?</p>
+<p><strong>2c. Would it look different for some people or places?</strong> The left side of the figure lists factors that the authors think could make the greenspace–health relationship stronger or weaker. They organize these into groups. Name the groups, and pick one factor that you think would matter a lot. Explain in a sentence why the relationship might be stronger (or weaker) in that group.</p>
 <div class="callout callout-style-default callout-note callout-titled" title="💡 Answer guide — click to reveal after attempting">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -333,30 +320,30 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>3a.</strong> The three groups of moderating factors are:</p>
+<p><strong>2a.</strong> The three categories of routes are:</p>
 <ol type="1">
-<li><strong>Demographic factors</strong> (age, gender, ethnicity, SES, occupation and lifestyle, household characteristics, dog ownership, car ownership)</li>
-<li><strong>Living context</strong> (cultural factors, community activity, safety and infrastructure, government policy, rural–urban setting, surface/greenery on routes)</li>
-<li><strong>Characteristics of green space</strong> (features, quality, maintenance/attractiveness, level and type of use, safety and privacy)</li>
+<li><strong>Improved perceptions of the living environment</strong> (e.g., satisfaction with the neighborhood)</li>
+<li><strong>Aesthetic pleasure and relaxation from viewing greenspace</strong></li>
+<li><strong>Use of greenspace</strong> — including relaxation, physical activity (jogging, playing sports), active travel (walking and cycling), contact with nature, social interaction, and group activities</li>
 </ol>
-<p>Climate is shown separately as a fourth column in the figure.</p>
-<p><strong>3b.</strong> Calling SES a <em>confounder</em> means: wealthier neighborhoods tend to have more greenspace AND lower disease rates through entirely separate mechanisms, so SES creates a spurious association that must be removed by adjusting for it in a model. Calling SES a <em>moderator (effect modifier)</em> means something different: the <em>size</em> of the greenspace–health benefit differs by SES level — for example, lower-SES residents may benefit more from greenspace access because they have fewer alternative health-promoting resources. The authors suggest both may be true simultaneously. Adjusting for SES (as a confounder) removes its confounding influence on the overall estimate; stratifying by SES (as a modifier) reveals whether the greenspace benefit is bigger or smaller in different groups.</p>
-<p><strong>3c.</strong> Several variables work. For example:</p>
-<ul>
-<li><code>pov_allage</code> (tract-level poverty proportion): you could compare the greenspace–health association in high-poverty versus low-poverty tracts</li>
-<li><code>age</code>: compare the association in younger versus older participants</li>
-<li><code>female</code> (0/1): compare the association by sex, as the paper discusses gender differences in greenspace use</li>
-</ul>
+<p><strong>2b.</strong> Any well-reasoned story works. Example: <em>People who live near more greenspace have more places to walk, jog, and play, so they are more physically active; regular physical activity lowers blood pressure and helps with weight management.</em> Notice that your story makes two claims — greenspace → activity, and activity → health. Each one could be true or false on its own.</p>
+<p><strong>2c.</strong> The groups are:</p>
+<ol type="1">
+<li><strong>Demographic factors</strong> (age, gender, ethnicity, socioeconomic status, occupation and lifestyle, household characteristics, dog and car ownership)</li>
+<li><strong>Living context</strong> (cultural factors, community activity, safety and infrastructure, government policy, rural–urban setting)</li>
+<li><strong>Characteristics of the greenspace itself</strong> (features, quality, maintenance, type of use, safety)</li>
+</ol>
+<p>Climate appears separately. Example of a good answer: <em>Safety — if a park is nearby but people feel unsafe there, they may not use it, so greenspace would matter less for health in neighborhoods where people feel unsafe.</em></p>
 </div>
 </div>
 </div>
 <hr>
 </section>
-<section id="part-4-read-critically-what-is-missing" class="level1">
-<h1>Part 4: Read Critically — What Is Missing?</h1>
-<p>A conceptual framework is a theory about what matters. Part of reading a framework critically is noticing what it <em>doesn’t</em> include, and asking whether that matters.</p>
-<p><strong>4a.</strong> The authors acknowledge in their Discussion that the framework was built primarily from cross-sectional studies. Why does that matter? What types of causal claims does Figure 1 make that cross-sectional evidence cannot actually establish?</p>
-<p><strong>4b.</strong> The authors note one route of mediation that was <em>deliberately excluded</em> from the framework — the role of greenspace as a protector from environmental stressors such as pollution and heat (see the end of page 67 in the paper). Why did they exclude it? Do you agree with that decision, given what we now know about greenspace and air quality?</p>
+<section id="part-3-read-critically-what-is-missing" class="level1">
+<h1>Part 3: Read Critically — What Is Missing?</h1>
+<p>A conceptual framework is a theory about what matters. Part of reading a framework is noticing what it <em>doesn’t</em> include, and asking whether that matters.</p>
+<p><strong>3a.</strong> The authors note one route that they <em>deliberately left out</em> of the framework — greenspace protecting people from environmental stressors such as air pollution and heat (see the end of page 67 in the paper). Why did they leave it out? Given what you know about trees, air quality, and urban heat, do you agree?</p>
+<p><strong>3b.</strong> The framework was built mostly from studies that measured greenspace and health at the same point in time. The arrows in Figure 1 all point from greenspace toward health. Can you think of a reason the arrow might sometimes run the <em>other</em> way — or a reason that people in green neighborhoods might be healthier that has nothing to do with the greenspace itself?</p>
 <div class="callout callout-style-default callout-note callout-titled" title="💡 Answer guide — click to reveal after attempting">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -369,8 +356,100 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>4a.</strong> Cross-sectional studies measure everything at one point in time, making it impossible to establish what came first. Figure 1 uses arrows to imply temporal sequence and causal direction — but those arrows are theoretical claims, not conclusions from cross-sectional data. In particular, you cannot rule out reverse causation (healthier people choosing to live near greenspace) or confirm that the mediating variables operate in the sequence the diagram shows.</p>
-<p><strong>4b.</strong> The authors excluded it primarily because of insufficient epidemiological evidence at the time — not enough studies had directly tested it as a mechanism linking greenspace access to health outcomes in free-living populations. Whether that was the right call is worth debating: there is a plausible biological mechanism (trees absorb particulate matter, greenspace reduces urban heat island effects), and we now know considerably more about greenspace and air quality. Many researchers would argue this pathway deserves inclusion in updated versions of the framework — and indeed, the authors themselves suggest it “could potentially be incorporated” as evidence emerges.</p>
+<p><strong>3a.</strong> The authors excluded it mainly because, at the time, there was not enough epidemiological evidence that it operated as a pathway in real populations. Whether that was the right call is worth debating: the mechanism is plausible (trees can remove some air pollutants and reduce the urban heat island effect), and much more research has been done since 2013. Many researchers would include it in an updated version — and the authors themselves say it “could potentially be incorporated” as evidence emerges. For an environmental health study, this is exactly the kind of decision you should make on purpose and explain.</p>
+<p><strong>3b.</strong> Some possibilities:</p>
+<ul>
+<li><strong>The arrow runs the other way:</strong> healthier, more active people may <em>choose</em> to live near parks.</li>
+<li><strong>Something else explains both:</strong> wealthier neighborhoods often have more and better-maintained greenspace, <em>and</em> residents with more money tend to have better health for many other reasons (healthcare access, healthier housing, less financial stress).</li>
+</ul>
+<p>You don’t need names for these problems yet — but notice that you thought of them <em>by looking at the framework</em>. That is one of the main reasons to draw one. We will come back to these ideas, with formal names and methods for dealing with them, in later lessons.</p>
+</div>
+</div>
+</div>
+<hr>
+</section>
+<section id="part-4-from-framework-to-study-plan" class="level1">
+<h1>Part 4: From Framework to Study Plan</h1>
+<p>This is where the framework starts doing work for <em>your</em> project. You’ll practice the steps you will follow for Milestone 1, using the greenspace framework and our class dataset (see the <a href="./codebook.html">Data Codebook</a>).</p>
+<p><strong>4a. Pick one arrow.</strong> Choose one exposure → outcome relationship from Figure 1 that you could study in Philadelphia.</p>
+<p><strong>4b. Write a research question.</strong> One sentence, ending in a question mark. Name the population, the exposure, and the outcome.</p>
+<p><strong>4c. Turn it into a hypothesis.</strong> Rewrite the question as a directional statement — what do you <em>expect</em> to find?</p>
+<p><strong>4d. List the boxes you need.</strong> Using Figure 1, list the variables you would need to study your relationship well: the exposure, the outcome, at least one route from Part 2, at least one factor that might change the relationship, and at least one “other explanation” from Part 3b.</p>
+<p><strong>4e. Check the data.</strong> For each variable on your list, look in the Data Codebook. Is it there? What is it called? If it is <em>not</em> there, write one sentence about what that means for your study.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="💡 Answer guide — click to reveal after attempting">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>💡 Answer guide — click to reveal after attempting
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>One worked example (many others are possible):</p>
+<p><strong>4a.</strong> Neighborhood greenspace → mental health.</p>
+<p><strong>4b.</strong> <em>Among adults living in Philadelphia, is living in a census tract with more greenness associated with reporting good mental health?</em></p>
+<p><strong>4c.</strong> <em>Among adults living in Philadelphia, those living in census tracts with higher greenness will be more likely to report good mental health than those living in tracts with lower greenness.</em></p>
+<p><strong>4d and 4e.</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>What it is in the framework</th>
+<th>Variable I’d want</th>
+<th>In the class data?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Exposure</td>
+<td>Neighborhood greenness</td>
+<td>✅ <code>X2015_NDVI</code> (tract NDVI) or <code>hrlctree</code> (tract tree canopy)</td>
+</tr>
+<tr class="even">
+<td>Outcome</td>
+<td>Mental health</td>
+<td>✅ <code>mental_health</code> (also <code>stress</code>, <code>extreme_stress</code>)</td>
+</tr>
+<tr class="odd">
+<td>A route (Part 2)</td>
+<td>Uses greenspace / is physically active</td>
+<td>⚠️ Partly — <code>physical_activity</code> exists, but it doesn’t tell us whether the activity happened in greenspace</td>
+</tr>
+<tr class="even">
+<td>A route (Part 2)</td>
+<td>Social interaction</td>
+<td>✅ <code>social_capital</code></td>
+</tr>
+<tr class="odd">
+<td>Might change the relationship (Part 2c)</td>
+<td>Age, gender</td>
+<td>✅ <code>age</code>, <code>gender</code></td>
+</tr>
+<tr class="even">
+<td>Might change the relationship (Part 2c)</td>
+<td>Feeling safe in the neighborhood</td>
+<td>✅ <code>daytime_safe</code></td>
+</tr>
+<tr class="odd">
+<td>Other explanation (Part 3b)</td>
+<td>Neighborhood poverty</td>
+<td>✅ <code>pov_allage</code></td>
+</tr>
+<tr class="even">
+<td>Not in the data</td>
+<td>Quality or maintenance of the greenspace</td>
+<td>❌ Not available — a limitation to name in the write-up</td>
+</tr>
+</tbody>
+</table>
+<p>Notice that the last row is just as useful as the others. A framework tells you what you <em>can’t</em> measure, so you can say so honestly before anyone asks.</p>
 </div>
 </div>
 </div>
@@ -378,8 +457,21 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="wrapping-up" class="level1">
 <h1>Wrapping Up</h1>
-<p>The framework-reading skills you just applied — finding the exposure, outcome, mediators, and moderators in someone else’s published diagram — are exactly the skills you need to build your own framework for Milestone 1.</p>
-<p>As you move into the Apply work, keep this in mind: <strong>every box in your framework needs a sentence of justification.</strong> Lachowycz and Jones wrote paragraphs for each element. Your Milestone 1 written explanation asks for one sentence per variable explaining why it is there and what role it plays — the same kind of reasoning, at a smaller scale.</p>
+<p>You just used someone else’s framework to do the three things a framework is for: focus a question, make assumptions visible, and figure out what data you need. Milestone 1 asks you to do the same thing for your own exposure and outcome.</p>
+<p>As you move into the Apply work, keep this in mind: <strong>every box in your framework needs a sentence of justification.</strong> Lachowycz and Jones wrote paragraphs for each element. Your Milestone 1 written explanation asks for one sentence per variable explaining why it is there — the same kind of reasoning, at a smaller scale.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Coming later in the course
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The boxes you sorted with plain questions today have formal names. The “routes” in Part 2 are called <strong>mediators</strong>. The factors that could make the relationship stronger or weaker are <strong>effect modifiers</strong> (Lachowycz and Jones call them <em>moderators</em>). The “other explanations” in Part 3b include <strong>confounders</strong>. In <a href="./lesson7.html">Lesson 7</a> and <a href="./lesson8.html">Lesson 8</a> you will learn what each one means for your analysis — and you will revisit Figure 1 to relabel it.</p>
+</div>
+</div>
 
 
 </section>
