@@ -39,7 +39,7 @@ It is written for students and walks through how to build a model from a researc
 ::: {.callout-important}
 ## How to use this tutorial
 
-Work through the four parts in order — each builds on the one before it. Each part uses collapsible callout boxes to reveal answers after you have thought through each question yourself.
+Work through the three parts in order — each builds on the one before it. Each part uses collapsible callout boxes to reveal answers after you have thought through each question yourself.
 
 **For the reflection questions:** write your answers in your own words before you click to reveal the answer. The goal is to develop your reasoning, not produce the exact right phrasing.
 :::
@@ -135,52 +135,9 @@ You don't need names for these problems yet — but notice that you thought of t
 
 ---
 
-# Part 4: From Framework to Study Plan
-
-This is where the framework starts doing work for *your* project. You'll practice the steps you will follow for Milestone 1, using the greenspace framework and our class dataset (see the [Data Codebook](codebook.qmd)).
-
-**4a. Pick one arrow.** Choose one exposure → outcome relationship from Figure 1 that you could study in Philadelphia.
-
-**4b. Write a research question.** One sentence, ending in a question mark. Name the population, the exposure, and the outcome.
-
-**4c. Turn it into a hypothesis.** Rewrite the question as a directional statement — what do you *expect* to find?
-
-**4d. List the boxes you need.** Using Figure 1, list the variables you would need to study your relationship well: the exposure, the outcome, at least one route from Part 2, at least one factor that might change the relationship, and at least one "other explanation" from Part 3b.
-
-**4e. Check the data.** For each variable on your list, look in the Data Codebook. Is it there? What is it called? If it is *not* there, write one sentence about what that means for your study.
-
-::: {.callout-note collapse="true" title="💡 Answer guide — click to reveal after attempting"}
-
-One worked example (many others are possible):
-
-**4a.** Neighborhood greenspace → mental health.
-
-**4b.** *Among adults living in Philadelphia, is living in a census tract with more greenness associated with reporting good mental health?*
-
-**4c.** *Among adults living in Philadelphia, those living in census tracts with higher greenness will be more likely to report good mental health than those living in tracts with lower greenness.*
-
-**4d and 4e.**
-
-| What it is in the framework | Variable I'd want | In the class data? |
-|---|---|---|
-| Exposure | Neighborhood greenness | ✅ `X2015_NDVI` (tract NDVI) or `hrlctree` (tract tree canopy) |
-| Outcome | Mental health | ✅ `mental_health` (also `stress`, `extreme_stress`) |
-| A route (Part 2) | Uses greenspace / is physically active | ⚠️ Partly — `physical_activity` exists, but it doesn't tell us whether the activity happened in greenspace |
-| A route (Part 2) | Social interaction | ✅ `social_capital` |
-| Might change the relationship (Part 2c) | Age, gender | ✅ `age`, `gender` |
-| Might change the relationship (Part 2c) | Feeling safe in the neighborhood | ✅ `daytime_safe` |
-| Other explanation (Part 3b) | Neighborhood poverty | ✅ `pov_allage` |
-| Not in the data | Quality or maintenance of the greenspace | ❌ Not available — a limitation to name in the write-up |
-
-Notice that the last row is just as useful as the others. A framework tells you what you *can't* measure, so you can say so honestly before anyone asks.
-
-:::
-
----
-
 # Wrapping Up
 
-You just used someone else's framework to do the three things a framework is for: focus a question, make assumptions visible, and figure out what data you need. Milestone 1 asks you to do the same thing for your own exposure and outcome.
+You just used someone else's framework to find the main question and to make its assumptions visible. The third job, figuring out what data you need, is the focus of this week's **Knowledge Check** on Canvas: it walks you from Figure 1 to a research question, a hypothesis, and a list of variables from the class dataset. Milestone 1 then asks you to do the same thing for your own exposure and outcome.
 
 As you move into the Apply work, keep this in mind: **every box in your framework needs a sentence of justification.** Lachowycz and Jones wrote paragraphs for each element. Your Milestone 1 written explanation asks for one sentence per variable explaining why it is there — the same kind of reasoning, at a smaller scale.
 
