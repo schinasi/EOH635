@@ -13,13 +13,15 @@ Welcome! These tutorials walk through the R and analysis skills used in this cou
 
 ## Lessons
 
-Lesson numbers match the course week. Week 1 is orientation and technical setup, and Week 3 is
-about developing your research question and hypothesis (on Canvas), so neither has a tutorial.
+Lesson numbers match the course week. Week 1 is orientation and technical setup, so it has no tutorial.
 
 - Lesson 2: Intro to R and Handling Data, in three parts:
   - [Part 1: R Basics, Project Organization & Packages](lesson2a.qmd)
   - [Part 2: Reading and Exploring Data](lesson2b.qmd)
   - [Part 3: Creating Variables, Merging, and Saving Data](lesson2c.qmd)
+- [Lesson 3: Sharpening a Research Question](lesson3.qmd)
+  — practice questions (with answers) on turning a broad interest into a research question and
+  hypothesis that the class dataset can answer; no R code this week
 - [Lesson 4: Exploratory Data Analysis & Data Cleaning](lesson4.qmd)
 - [Lesson 5: Exposure Assessment & Misclassification](lesson5.qmd)
   — coding decisions for a continuous exposure (NDVI), and how differential vs. non-differential
