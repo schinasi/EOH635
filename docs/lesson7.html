@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Leah Schinasi">
-<meta name="dcterms.date" content="2026-11-17">
+<meta name="dcterms.date" content="2026-12-03">
 
 <title>Lesson 7: Confounding &amp; Directed Acyclic Graphs (DAGs) – EOH 635: Managing and Analyzing Environmental Epidemiology Data</title>
 <style>
@@ -79,7 +79,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
@@ -1737,10 +1737,6 @@ window.Quarto = {
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link" href="./lesson3.html"> 
-<span class="menu-text">Lesson 3: Conceptual Frameworks</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./lesson4.html"> 
 <span class="menu-text">Lesson 4: EDA &amp; Cleaning</span></a>
   </li>  
@@ -2109,7 +2105,7 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 17, 2026</p>
+      <p class="date">December 3, 2026</p>
     </div>
   </div>
   
@@ -2208,7 +2204,7 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 <p>The third condition can’t be checked with data alone — it depends on what you believe causes what. That is the job of a <strong>directed acyclic graph (DAG)</strong>: you write down your assumptions about the causal structure <em>before</em> looking at the data, and the rules of the DAG tell you which variables need to be adjusted for.</p>
 <section id="step-1-write-down-the-dag" class="level2">
 <h2 class="anchored" data-anchor-id="step-1-write-down-the-dag">Step 1: Write down the DAG</h2>
-<p>Here is one DAG for tree canopy and high blood pressure, built from the kind of reasoning you did for your conceptual framework in Week 3:</p>
+<p>Here is one DAG for tree canopy and high blood pressure. It starts from the research question and hypothesis, then asks what else could cause the exposure, the outcome, or both:</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="images/lesson6_dag.png" class="img-fluid figure-img" style="width:90.0%"></p>
@@ -2329,7 +2325,7 @@ globalThis.qwebrCreateMonacoEditorInstance = function (cellData) {
 <div class="callout-body-container callout-body">
 <p>Using <strong>your project’s exposure and outcome</strong>:</p>
 <ol type="1">
-<li>Start from your conceptual framework (Milestone 1). List the variables that might cause your exposure, your outcome, or both, and any mediators. Include important variables even if they are <strong>not in the dataset</strong>, and mark them as unmeasured.</li>
+<li>Start from your research question and hypothesis (Milestone 1). List the variables that might cause your exposure, your outcome, or both, and any mediators. Include important variables even if they are <strong>not in the dataset</strong>, and mark them as unmeasured.</li>
 <li>Draw the DAG, following the DAGitty video tutorial.</li>
 <li>Sort the paths into causal and backdoor paths. Which variables are in your minimally sufficient adjustment set? Does any set work if some variables are unmeasured?</li>
 </ol>

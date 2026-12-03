@@ -145,8 +145,8 @@ need to be adjusted for.
 
 ## Step 1: Write down the DAG
 
-Here is one DAG for tree canopy and high blood pressure, built from the kind of reasoning you did
-for your conceptual framework in Week 3:
+Here is one DAG for tree canopy and high blood pressure. It starts from the research question
+and hypothesis, then asks what else could cause the exposure, the outcome, or both:
 
 ![A DAG for tree canopy cover and high blood pressure](images/lesson6_dag.png){width=90%}
 
@@ -266,8 +266,8 @@ what each variable represents.
 ::: {.callout-tip title="🧠 Your Turn: Draw a DAG for your own project"}
 Using **your project's exposure and outcome**:
 
-1. Start from your conceptual framework (Milestone 1). List the variables that might cause your
-   exposure, your outcome, or both, and any mediators. Include important variables even if they
+1. Start from your research question and hypothesis (Milestone 1). List the variables that might
+   cause your exposure, your outcome, or both, and any mediators. Include important variables even if they
    are **not in the dataset**, and mark them as unmeasured.
 2. Draw the DAG, following the DAGitty video tutorial.
 3. Sort the paths into causal and backdoor paths. Which variables are in your minimally sufficient

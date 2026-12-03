@@ -20,8 +20,6 @@ website:
             text: "Part 2: Reading & Exploring Data"
           - href: lesson2c.qmd
             text: "Part 3: New Variables, Merging & Saving"
-      - href: lesson3.qmd
-        text: "Lesson 3: Conceptual Frameworks"
       - href: lesson4.qmd
         text: "Lesson 4: EDA & Cleaning"
       - href: lesson5.qmd

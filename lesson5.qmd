@@ -672,4 +672,4 @@ ggplot(data, aes(x = factor(YOUR_EXPOSURE_quartile), y = YOUR_EXPOSURE)) +
   only tool available for reasoning about the direction of bias.
 
 **Next in the course:** regression modeling — how we actually estimate and interpret the
-exposure-outcome associations we've been setting up to study since Lesson 3.
+exposure-outcome associations we've been setting up to study since Week 3.

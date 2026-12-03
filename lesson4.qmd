@@ -19,17 +19,17 @@ filters:
 ---
 
 In [Lesson 2](lesson2a.qmd), we read in and manipulated our data set, and merged in NDVI
-(greenness) data by census tract. Last week (Week 3) you worked through hypothesis components
-(exposure, outcome, population, expected relationship) and used a conceptual framework to turn a
-research question into a study plan. This week's module is about **exploratory data analysis and
+(greenness) data by census tract. Last week (Week 3) you turned a broad interest into a research
+question and hypothesis (population, exposure, outcome, comparison) and checked the Data Codebook
+to see whether this dataset can answer it. This week's module is about **exploratory data analysis and
 data cleaning**. This tutorial is the **Practice** half: hands-on
 descriptive statistics, data cleaning, and visualization in R.
 
 That's not busywork. Every study population, exposure, and outcome needs to be *characterized*
 before it can be modeled — and this week's skills are exactly what you'll need for **Project
-Milestone 1** (research question, hypothesis, and conceptual framework), due this week. Milestone 1
-asks you to start characterizing the exposure and outcome you're considering for your own project,
-using this same class dataset. Everything below — checking distributions, spotting errors,
+Milestone 1** (research question, hypothesis, and initial descriptive analysis), due this week.
+Milestone 1 asks you to characterize the exposure and outcome from your Week 3 pitch, using this
+same class dataset. Everything below — checking distributions, spotting errors,
 visualizing a relationship — is directly reusable for that.
 
 ::: {.callout-important}
@@ -697,15 +697,14 @@ print(tree_by_education)
 You now have a working toolkit for characterizing a dataset: checking for missing values and
 logical inconsistencies, summarizing distributions, building frequency tables, and visualizing
 relationships with histograms, boxplots, scatter plots, and grouped summary tables. That's exactly
-what **Project Milestone 1** (due this week) asks you to start doing for your own chosen exposure
-and outcome — pick your pair from this dataset, and run them through the same steps you just
-practiced here.
+what **Project Milestone 1** (due this week) asks you to do for the exposure and outcome you chose
+in your Week 3 pitch: run them through the same steps you just practiced here.
 
 Next week, we turn to **exposure assessment and misclassification** — how exposure gets measured
 and coded, and what happens when that measurement isn't perfect. Before then, take a closer look
 at the environmental exposure variables in the [Data Codebook](codebook.qmd) (tree canopy,
-traffic density, crime, air/greenness measures) as you think about which one you want to build
-your project around.
+traffic density, crime, air/greenness measures), especially the one your project is built around:
+how was it measured, and what might that measurement miss?
 
 # ======================================================
 # 🚀 Quick-Start Script for Your Own Project
